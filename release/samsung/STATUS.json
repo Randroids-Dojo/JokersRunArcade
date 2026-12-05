@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T08:17:31.315189+00:00",
+  "updatedAt": "2026-12-05T11:46:44.581303+00:00",
   "state": "package_ready_to_submit_waiting_for_paid_billing_and_tv_verification",
   "application": "Joker's Run",
   "version": "1.0.0",
@@ -52,19 +52,19 @@
     "featureReloadVerified": true,
     "billingPriceTarget": "USD 2.99, matching live Google Play U.S. price.",
     "billingConfigured": false,
-    "billingBlocker": "Checkout company and payout registration and the intended USD 2.99 Paid App configuration remain incomplete. Billing Info declaration is unset.",
+    "billingBlocker": "Company and payout registration are saved and read back. The current DPI Add Product menu has no Paid App option and Seller Office has no upfront-price field. The USD 2.99 upfront-price route remains unconfirmed; Billing Info is unset.",
     "imagesStaged": true,
     "imagesSaveVerified": true,
     "imagesBlocker": null,
     "uiDescriptionAttachedVerified": true,
     "uiDescriptionUploadNote": "JokersRun-UI-Description-1.0.0.pptx uploaded, saved with success acknowledgement, and read back after reload and navigating away/back.",
-    "browserAutomation": "Signed-in Samsung Chrome session verified; saved images, review document and package read back. No final certification submission was made.",
-    "authenticationObservation": "Owner entered a Samsung backup code. Work email randy@randroid.dev and Randroid LLC Public Group were verified live before uploads on 2026-12-05.",
+    "browserAutomation": "Company and payout saved, then read back in Change Information (All Apps). United States default market saved. Live Google Play merchant payout account matched. No billing declaration or certification submission was made.",
+    "authenticationObservation": "Work account and Randroid LLC group verified again on December 5. Existing saved credentials and existing backup codes restored expired portal sessions; no password, two-step setting or vault item was changed.",
     "checkoutPhoneVerificationCompleted": true,
     "checkoutPhoneVerificationVerifiedAt": "2026-12-05",
     "imagesStagingObservation": "Logo, icon background, legacy icon, detail background and four JPEG screenshots uploaded. Save confirmation completed; all image slots and accepted agreement verified after reload.",
     "imageUseAgreementAuthorized": true,
-    "checkoutCompanyDraft": "Company name Randroid LLC and manager email entered in the open Checkout form; not saved. Other required company and bank fields remain incomplete.",
+    "checkoutCompanyDraft": null,
     "packagePreTestPassed": true,
     "packageSavedAndReadbackVerified": true,
     "packageVersion": "1.0.0",
@@ -83,10 +83,35 @@
     "geoIpBlock": "Unuse; persisted",
     "releaseFormChecked": true,
     "releaseFormBlocker": "All information must be entered to submit. You can submit after you input the 'Billing Info'.",
-    "storeUploadsVerifiedAt": "2026-12-05T08:17:31.315189+00:00"
+    "storeUploadsVerifiedAt": "2026-12-05T08:17:31.315189+00:00",
+    "checkoutCompanySavedAndReadbackVerified": true,
+    "checkoutPayoutSavedAndReadbackVerified": true,
+    "checkoutGooglePlayPayoutMatchVerified": true,
+    "checkoutGooglePlayPayoutVerificationScope": "Matched the saved account to the live Google Play Apps merchant profile, How you get paid, and verified the account holder. Numeric bank and tax details remain outside Git.",
+    "checkoutCompanyReadbackUrl": "https://dpi.samsungcheckout.com/settings/changeinformation",
+    "checkoutDefaultCountry": "United States of America",
+    "checkoutAppIdVerified": "3202611050850",
+    "checkoutProductCreated": false,
+    "checkoutProductCount": 0,
+    "checkoutProductTypeOptions": [
+      "Consumable",
+      "Non Consumable",
+      "Limited Period",
+      "Subscription",
+      "Dynamic Product"
+    ],
+    "checkoutPaidAppOptionAvailableInCurrentMenu": false,
+    "checkoutUpfrontPaidAppSupport": "Unconfirmed. Samsung Developer web documentation lists Paid App, but the live menu and linked full PDF guide page 17 omit it. This does not establish that upfront paid apps are unsupported globally.",
+    "checkoutSetupVerifiedAt": "2026-12-05T11:46:44.581303+00:00",
+    "checkoutPricingSupportQuestion": {
+      "prepared": true,
+      "sent": false,
+      "authorization": "pending",
+      "purpose": "Ask Samsung TV Seller Office how to enable USD 2.99 upfront pricing for this Tizen TV app and select Billing Info accurately."
+    }
   },
   "blockers": [
-    "Samsung Checkout company and payout-account registration and the intended USD 2.99 Paid App configuration are incomplete.",
+    "The USD 2.99 upfront-price configuration is unresolved: Paid App is absent from this app's live DPI product menu. Company and payout registration are complete.",
     "Seller Office blocks the release form until Billing Info is entered. No final release request was submitted.",
     "No Tizen TV is connected. Signed-package installation, supplied identifier matching and complete physical-TV playtesting remain unverified.",
     "Supported model groups still need selection and certification still needs submission after the remaining setup and verification."
@@ -99,10 +124,10 @@
     "Store logo/background, legacy icon, detail background and four screenshots saved and reload verified; approved image-use agreement accepted",
     "Completed 14-slide UI Description PPTX uploaded, saved and read back with no-login/no-voucher reviewer notes",
     "Previously saved English listing, Game category, 12+ self-rating, no personal information collection and U.S. territory; optional gamepad declaration read back",
-    "Checkout phone verification completed; known company name and manager email entered in the open, unsaved company form"
+    "Checkout phone, verified company registration, matching Google Play merchant payout account and United States default app market; company/payout read back after saving"
   ],
   "pending": [
-    "Complete verified company and payout-account registration in Samsung Checkout and configure the intended USD 2.99 Paid App",
+    "Resolve and configure the intended USD 2.99 upfront price; confirm the discrepancy between Samsung web documentation and the current portal/full PDF guide",
     "Complete the Seller Office Billing Info declaration consistently with the actual paid-app configuration and no in-app purchases",
     "Connect the TV in Developer Mode and install the signed WGT to verify the supplied identifier matches that TV",
     "Complete a physical-TV mission and remote/gamepad/platform lifecycle playtest, recording model, firmware, package hash and results",

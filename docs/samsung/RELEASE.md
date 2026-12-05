@@ -159,19 +159,31 @@ Record the exact model, firmware, Tizen version, package hash and results.
    December 5. Geo IP Block remains Unuse.
 7. Register verification information: no app login, no geo-block, no in-app
    purchases or voucher. Mission 01 is the only playable mission. Target the
-   verified Google Play U.S. price of **USD 2.99**. Samsung supports Paid App
-   distribution through its [Checkout DPI portal](https://dpi.samsungcheckout.com/),
-   Phone verification was completed by the owner and confirmed by loading
-   Checkout's company-information form on December 5, 2026. Company and payout
-   registration remain incomplete. Verify current legal details before entering
-   them; no bank details have been entered. Do not publish the paid game as free.
+   verified Google Play U.S. price of **USD 2.99**. On December 5, 2026, phone
+   verification, company registration and payout setup were completed in the
+   [Checkout DPI portal](https://dpi.samsungcheckout.com/). Company and payout
+   details were read back in Settings > Change Information (All Apps); the stored
+   account is masked on readback. The account and holder match the live Google
+   Play Apps merchant profile's **How you get paid** section. Legal company details
+   were checked against the current Google profile and original company records.
+   Tax identifiers, bank numbers and authentication data remain outside Git.
+   The United States default market is set for app `3202611050850`.
+   Do not publish the paid game as free.
    The owner-approved image-use/copyright agreement was accepted and reload
    verified with the saved images. Billing Info remains unset: Samsung blocks the
    release form until it is completed. The [Billing Info guide](https://developer.samsung.com/tv-seller-office/guides/applications/entering-application-information.html#Entering-Billing-Information)
    describes in-app billing; the [DPI guide](https://developer.samsung.com/smarttv/develop/guides/samsung-checkout/samsung-checkout-dpi-portal.html)
-   lists Paid App registration. The offline package has no in-app billing API;
-   verify the declaration against the intended DPI Paid App configuration before
-   saving it. Do not assert an unimplemented purchase integration or its tests.
+   lists Paid App registration. However, the live Add Product menu offers only
+   Consumable, Non Consumable, Limited Period, Subscription and Dynamic Product.
+   The linked [full DPI guide](https://developer.samsung.com/smarttv/file/fac46dba-4cb5-4efa-b90d-430e740b03fe),
+   page 17, also omits Paid App. Seller Office Billing Info has no upfront-price
+   field. Upfront paid-app support for this account is therefore unconfirmed;
+   the documentation alone does not establish a working paid release route.
+   No product or alternative in-app purchase was created. A support question is
+   prepared but has not been sent; outbound contact awaits explicit authorization.
+   The offline package has no in-app billing API. Resolve pricing and the correct
+   Billing Info declaration before saving it or requesting certification. Do not
+   assert an unimplemented purchase integration or its tests.
 8. Request New Release / submit certification, then reload and record the actual
    resulting status and timestamp in `STATUS.json`. Upload, submission, approval
    and public availability are separate milestones.

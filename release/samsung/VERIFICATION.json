@@ -334,7 +334,7 @@
     "screenshotProvenance": "Desktop-browser renders of packaged TV build, not physical TV evidence."
   },
   "sellerOffice": {
-    "observedAt": "2026-12-05T08:17:31.315189+00:00",
+    "observedAt": "2026-12-05T11:46:44.581303+00:00",
     "appId": "3202611050850",
     "accountAndGroupVerified": true,
     "imagesSavedAndReloadVerified": true,
@@ -351,5 +351,31 @@
     "approved": false,
     "publiclyAvailable": false,
     "releaseFormBlocker": "All information must be entered to submit. You can submit after you input the 'Billing Info'."
+  },
+  "samsungCheckout": {
+    "observedAt": "2026-12-05T11:46:44.581303+00:00",
+    "appId": "3202611050850",
+    "companyProfileSavedAndReadbackVerified": true,
+    "payoutProfileSavedAndReadbackVerified": true,
+    "googlePlayMerchantPayoutAccountMatched": true,
+    "googlePlayPayoutVerificationSource": "Play Console Payments profile, Google Play Apps, How you get paid",
+    "defaultCountry": "United States of America",
+    "productCount": 0,
+    "paidAppOptionInCurrentMenu": false,
+    "productTypeOptions": [
+      "Consumable",
+      "Non Consumable",
+      "Limited Period",
+      "Subscription",
+      "Dynamic Product"
+    ],
+    "upfrontPriceConfigured": false,
+    "priceTarget": "USD 2.99",
+    "billingInfoDeclarationSaved": false,
+    "documentationDiscrepancy": "Unconfirmed. Samsung Developer web documentation lists Paid App, but the live menu and linked full PDF guide page 17 omit it. This does not establish that upfront paid apps are unsupported globally.",
+    "fullGuideSource": "https://developer.samsung.com/smarttv/file/fac46dba-4cb5-4efa-b90d-430e740b03fe",
+    "fullGuidePage": 17,
+    "supportQuestionSent": false,
+    "privateDataInRepository": false
   }
 }
