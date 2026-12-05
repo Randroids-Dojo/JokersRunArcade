@@ -59,13 +59,19 @@ Packaging excludes SDK build metadata and old signatures. The signing command
 copies only content-manifest files into a clean staging directory before invoking
 the SDK, so a prior `build-web` run cannot add its `.buildResult` copy to the WGT.
 
-The current signed artifact is `release-artifacts/samsung/Joker's Run.wgt`, SHA-256
+The current signed artifact is `release-artifacts/samsung/Jokers_Run.wgt`, SHA-256
 `a91d7a766813686ed2bdb1af0ff239193b093b7b94ba5bc9f9797842a809d6b9`.
 Independent XML-signature verification passes for both signatures and all 111
 references. The embedded issuer certificates match Samsung's official author and
 Public distributor CAs. All 54 game files match the content manifest, with no SDK
-metadata in the package. This does not establish successful TV installation or
-Seller Office acceptance.
+metadata in the package. Samsung's upload pre-test passes, and version 1.0.0 is
+saved and read back as **Ready To Submit**. This does not establish successful TV
+installation, certification or public availability.
+
+Seller Office rejects apostrophes in the outer WGT filename, including the filename
+the SDK derives from the displayed app title. Signing now uses a clean SDK output
+directory and copies its finished archive to `Jokers_Run.wgt`. The outer rename
+preserves all signed bytes; the displayed title remains `Joker's Run`.
 
 ## Controls and lifecycle
 
@@ -121,19 +127,23 @@ Record the exact model, firmware, Tizen version, package hash and results.
 1. Reuse the verified Randroid LLC business group and work Samsung account at
    <https://seller.samsungapps.com/tv/>. The Public Group is limited to U.S.
    distribution; further territories require Samsung Partner Group approval.
-   On December 5, Samsung temporarily blocked text and voice verification for a few
-   hours. Seller Office offers an existing nine-digit backup code as an alternative;
-   no backup code was provided. SDK authentication succeeded separately.
+   On December 5, the owner completed backup-code sign-in after a temporary
+   text/voice block. The work email and Randroid LLC group were verified live
+   before store writes.
 2. Reuse Joker's Run (`3202611050850`), Tizen Web application, English default
    language. Its English title/description, Game category, Samsung 12+ self-rating
    and no-personal-information declaration were saved and reloaded. U.S. service
-   territory was saved. The optional gamepad feature save still needs readback.
-3. Upload the signed package. Resolve validation errors and select only verified
-   Tizen 8+ model groups, including the eligible 2026 groups. Read back version,
-   package identity and validation result.
+   territory was saved. The optional gamepad declaration was read back on
+   December 5.
+3. The signed `Jokers_Run.wgt` passed upload pre-test and is saved as version 1.0.0,
+   **Ready To Submit**. Samsung detected `JkRunTv001.JokersRun`, package
+   `JkRunTv001`, API 8.0 and architecture ALL. Select supported Tizen 8+ model
+   groups, including eligible 2026 groups, after physical compatibility checks.
 4. Fill the listing from `release/samsung/LISTING.json`, upload the two-part 1080p
    icon, legacy icon and four JPEG screenshots. Confirm public privacy URL text
-   matches the TV policy; the local public policy update is not automatically live.
+   matches the TV policy if using an external link; the local public policy update
+   is not automatically live. All required images were uploaded, saved and reload
+   verified on December 5, including four screenshots in the intended order.
 5. Complete age/content answers truthfully: aircraft combat and explosions,
    no blood/gore, no gambling, no chat, no purchases, no ads, no accounts or data
    collection. Do not invent an issued rating certificate. Region-specific rating
@@ -144,8 +154,9 @@ Record the exact model, firmware, Tizen version, package hash and results.
    themes and embedded fonts are retained. Seven actual browser-rendered UI
    screens are included; all slides were reviewed through a LibreOffice PDF
    render. The file's hash and verification are in `ui-description-receipt.json`.
-   Its attachment/save in Seller Office was interrupted by another Chrome
-   activity and was not verified. Resume in an idle Samsung browser context.
+   The attachment and no-login/no-voucher reviewer notes were saved with a success
+   acknowledgement and read back after reload and navigating away/back on
+   December 5. Geo IP Block remains Unuse.
 7. Register verification information: no app login, no geo-block, no in-app
    purchases or voucher. Mission 01 is the only playable mission. Target the
    verified Google Play U.S. price of **USD 2.99**. Samsung supports Paid App
@@ -154,9 +165,13 @@ Record the exact model, firmware, Tizen version, package hash and results.
    Checkout's company-information form on December 5, 2026. Company and payout
    registration remain incomplete. Verify current legal details before entering
    them; no bank details have been entered. Do not publish the paid game as free.
-   The owner explicitly approved the required image-use/copyright agreement.
-   Accept it when saving the icon, background and screenshot uploads, then reload
-   to verify persistence. Prior-session staging alone does not establish a save.
+   The owner-approved image-use/copyright agreement was accepted and reload
+   verified with the saved images. Billing Info remains unset: Samsung blocks the
+   release form until it is completed. The [Billing Info guide](https://developer.samsung.com/tv-seller-office/guides/applications/entering-application-information.html#Entering-Billing-Information)
+   describes in-app billing; the [DPI guide](https://developer.samsung.com/smarttv/develop/guides/samsung-checkout/samsung-checkout-dpi-portal.html)
+   lists Paid App registration. The offline package has no in-app billing API;
+   verify the declaration against the intended DPI Paid App configuration before
+   saving it. Do not assert an unimplemented purchase integration or its tests.
 8. Request New Release / submit certification, then reload and record the actual
    resulting status and timestamp in `STATUS.json`. Upload, submission, approval
    and public availability are separate milestones.

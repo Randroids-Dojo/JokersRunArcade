@@ -28,9 +28,10 @@ hardware compatibility or certification. See [Samsung release instructions](docs
 and the [submission status](release/samsung/STATUS.json) for the current gates.
 SDK CLI 10.3.9 and the Samsung author/distributor profile are set up; the signed
 package's signatures and payload hashes pass verification. Seller Office draft
-`3202611050850` exists and Checkout phone verification is complete. Submission
-still needs Seller Office sign-in, TV installation/playtesting, Checkout company
-and payout registration, and saved store uploads.
+`3202611050850` has the package saved as **Ready To Submit** after a successful
+pre-test. Store images, the UI Description and reviewer notes are saved and read
+back. Checkout phone verification is complete. Final submission still needs paid
+billing setup, TV installation/playtesting and supported model-group selection.
 
 ## Run
 

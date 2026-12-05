@@ -255,16 +255,16 @@
     "touchChecksTotal": 28
   },
   "package": {
-    "path": "/Users/randroid/Documents/Dev/JokersRunArcade/release-artifacts/samsung/Joker's Run.wgt",
+    "path": "/Users/randroid/Documents/Dev/JokersRunArcade/release-artifacts/samsung/Jokers_Run.wgt",
     "signed": true,
     "installable": null,
     "readyForDeviceInstall": true,
     "deviceInstallationVerified": false,
-    "uploadReady": null,
-    "storeAcceptanceVerified": false,
+    "uploadReady": true,
+    "storeAcceptanceVerified": true,
     "sha256": "a91d7a766813686ed2bdb1af0ff239193b093b7b94ba5bc9f9797842a809d6b9",
     "bytes": 1182731,
-    "blocker": "No Tizen TV is connected for installation and physical QA; Samsung Seller Office sign-in is temporarily blocked, so package upload/validation is unverified.",
+    "blocker": "Physical-TV installation/playtesting remain unverified. Final release is blocked by incomplete paid-app billing setup.",
     "payloadVerification": {
       "files": 54,
       "zipPathsMatchManifestPlusSignatures": true,
@@ -299,6 +299,17 @@
           "suppliedDuidPresentInSAN": true
         }
       ]
+    },
+    "storeAcceptanceScope": "Upload pre-test and saved package record only; not certification or public availability.",
+    "fileNameVerification": {
+      "name": "Jokers_Run.wgt",
+      "portalPreTest": "Pass",
+      "outerRenamePreservedArchiveSha256": true,
+      "updatedPackagerVerifiedWithRealSdk": true,
+      "isolatedSdkOutputMatchesFinalArchiveByteForByte": true,
+      "contentFiles": 54,
+      "signatureFiles": 2,
+      "uploadedReleaseArtifactUnchangedByIsolatedTest": true
     }
   },
   "contentFileCount": 54,
@@ -321,5 +332,24 @@
     "realScreenshotPanels": 7,
     "visualReview": "All 14 slides inspected through LibreOffice PDF render/contact sheet; detailed key-policy and language pages checked. No observed clipping or image mismatches.",
     "screenshotProvenance": "Desktop-browser renders of packaged TV build, not physical TV evidence."
+  },
+  "sellerOffice": {
+    "observedAt": "2026-12-05T08:17:31.315189+00:00",
+    "appId": "3202611050850",
+    "accountAndGroupVerified": true,
+    "imagesSavedAndReloadVerified": true,
+    "imageUseAgreementAccepted": true,
+    "uiDescriptionSavedAndReadbackVerified": true,
+    "reviewerNotesSavedAndReadbackVerified": true,
+    "gamepadDeclarationReadbackVerified": true,
+    "packagePreTest": "Pass",
+    "packageVersion": "1.0.0",
+    "packageFileName": "Jokers_Run.wgt",
+    "packageStatus": "Ready To Submit",
+    "packageSavedAndReadbackVerified": true,
+    "certificationRequested": false,
+    "approved": false,
+    "publiclyAvailable": false,
+    "releaseFormBlocker": "All information must be entered to submit. You can submit after you input the 'Billing Info'."
   }
 }

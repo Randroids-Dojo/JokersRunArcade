@@ -80,10 +80,16 @@ if (process.argv.includes('--sign')) {
     mkdirSync(dirname(destination), { recursive: true });
     copyFileSync(join(dist, name), destination);
   }
-  run(cli, ['package', '-t', 'wgt', '-s', profile, '-o', out, '--', staging]);
-  const packages = readdirSync(out).filter(name => name.endsWith('.wgt') && !name.includes('unsigned'));
+  const sdkOutput = join(out, 'package-output');
+  rmSync(sdkOutput, { recursive: true, force: true });
+  mkdirSync(sdkOutput, { recursive: true });
+  run(cli, ['package', '-t', 'wgt', '-s', profile, '-o', sdkOutput, '--', staging]);
+  const packages = readdirSync(sdkOutput).filter(name => name.endsWith('.wgt'));
   if (packages.length !== 1) throw new Error('Expected exactly one signed WGT. Inspect the output directory.');
-  const artifact = join(out, packages[0]);
+  // Seller Office rejects the apostrophe that the SDK copies from the app title.
+  // Renaming the outer archive preserves every signed byte inside it.
+  const artifact = join(out, 'Jokers_Run.wgt');
+  copyFileSync(join(sdkOutput, packages[0]), artifact);
   writeFileSync(join(out, 'signed-package.json'), JSON.stringify({ path: artifact, size: readFileSync(artifact).length, sha256: createHash('sha256').update(readFileSync(artifact)).digest('hex'), profile, samsungCertificateValidation: 'Required in Seller Office; local packaging alone does not establish store acceptance.' }, null, 2) + '\n');
   console.log(`Signed package: ${artifact}`);
 } else {
