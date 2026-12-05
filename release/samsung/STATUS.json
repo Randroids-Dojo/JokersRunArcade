@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T11:46:44.581303+00:00",
+  "updatedAt": "2026-12-05T20:04:47.132629+00:00",
   "state": "package_ready_to_submit_waiting_for_paid_billing_and_tv_verification",
   "application": "Joker's Run",
   "version": "1.0.0",
@@ -105,9 +105,18 @@
     "checkoutSetupVerifiedAt": "2026-12-05T11:46:44.581303+00:00",
     "checkoutPricingSupportQuestion": {
       "prepared": true,
-      "sent": false,
-      "authorization": "pending",
-      "purpose": "Ask Samsung TV Seller Office how to enable USD 2.99 upfront pricing for this Tizen TV app and select Billing Info accurately."
+      "sent": true,
+      "authorization": "approved",
+      "purpose": "Ask Samsung TV Seller Office how to enable USD 2.99 upfront pricing for this Tizen TV app and select Billing Info accurately.",
+      "channel": "Work email to Samsung Checkout support",
+      "sentAtLocal": "2026-12-05 14:01 America/Chicago",
+      "sentAndReadbackVerified": true,
+      "verifiedAt": "2026-12-05T20:03:24.256Z",
+      "subject": "Upfront paid-app pricing for Tizen TV app 3202611050850",
+      "recipientSource": "https://dpi.samsungcheckout.com/support/faq",
+      "sellerOfficeQnaTicketCreated": false,
+      "portalFallbackReason": "Seller Office Q&A description editor did not render; after hard reload the page body remained blank.",
+      "replyStatus": "Awaiting response"
     }
   },
   "blockers": [
@@ -127,7 +136,7 @@
     "Checkout phone, verified company registration, matching Google Play merchant payout account and United States default app market; company/payout read back after saving"
   ],
   "pending": [
-    "Resolve and configure the intended USD 2.99 upfront price; confirm the discrepancy between Samsung web documentation and the current portal/full PDF guide",
+    "Await Samsung pricing clarification, then resolve and configure the intended USD 2.99 upfront price and correct Billing Info declaration",
     "Complete the Seller Office Billing Info declaration consistently with the actual paid-app configuration and no in-app purchases",
     "Connect the TV in Developer Mode and install the signed WGT to verify the supplied identifier matches that TV",
     "Complete a physical-TV mission and remote/gamepad/platform lifecycle playtest, recording model, firmware, package hash and results",

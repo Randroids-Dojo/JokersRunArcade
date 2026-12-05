@@ -179,8 +179,13 @@ Record the exact model, firmware, Tizen version, package hash and results.
    page 17, also omits Paid App. Seller Office Billing Info has no upfront-price
    field. Upfront paid-app support for this account is therefore unconfirmed;
    the documentation alone does not establish a working paid release route.
-   No product or alternative in-app purchase was created. A support question is
-   prepared but has not been sent; outbound contact awaits explicit authorization.
+   No product or alternative in-app purchase was created. The owner-approved pricing
+   question was sent from the work email account to Samsung's official Checkout
+   support contact on December 5 at 14:01 America/Chicago. Gmail acknowledged
+   **Message sent**; sender, recipient, subject and the approved body were read
+   back in Sent Mail. The Seller Office description editor did not render, so the
+   message used the support address listed on DPI's Support > FAQ page. No Seller
+   Office Q&A ticket was created. Samsung's response remains pending.
    The offline package has no in-app billing API. Resolve pricing and the correct
    Billing Info declaration before saving it or requesting certification. Do not
    assert an unimplemented purchase integration or its tests.

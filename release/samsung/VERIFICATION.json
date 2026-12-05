@@ -375,7 +375,13 @@
     "documentationDiscrepancy": "Unconfirmed. Samsung Developer web documentation lists Paid App, but the live menu and linked full PDF guide page 17 omit it. This does not establish that upfront paid apps are unsupported globally.",
     "fullGuideSource": "https://developer.samsung.com/smarttv/file/fac46dba-4cb5-4efa-b90d-430e740b03fe",
     "fullGuidePage": 17,
-    "supportQuestionSent": false,
-    "privateDataInRepository": false
+    "supportQuestionSent": true,
+    "privateDataInRepository": false,
+    "supportQuestionSentAndReadbackVerified": true,
+    "supportQuestionChannel": "Work email to official Samsung Checkout support",
+    "supportQuestionSentAtLocal": "2026-12-05 14:01 America/Chicago",
+    "supportQuestionVerifiedAt": "2026-12-05T20:03:24.256Z",
+    "sellerOfficeQnaTicketCreated": false,
+    "supportResponse": "Not observed at send verification"
   }
 }
