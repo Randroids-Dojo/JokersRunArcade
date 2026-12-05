@@ -28,7 +28,7 @@
     "issuedAgeRating": null,
     "samsungSelfRating": "12+ (saved; pending Samsung review)"
   },
-  "pricing": "Target USD 2.99, matching Google Play U.S. Samsung Checkout supports Paid App; configuration awaits user-completed phone/two-step verification.",
+  "pricing": "Target USD 2.99, matching the Google Play U.S. price verified on 2026-11-07. Checkout phone verification is complete; company and payout-account registration and paid-app configuration remain incomplete.",
   "territories": "United States of America saved; Public Group is limited to U.S. distribution.",
   "assets": {
     "foreground": "assets/logo-1920x1080.png",

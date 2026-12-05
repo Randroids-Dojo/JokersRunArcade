@@ -1,4 +1,4 @@
-import { copyFileSync, existsSync, mkdirSync, readFileSync, readdirSync, writeFileSync } from 'node:fs';
+import { copyFileSync, existsSync, mkdirSync, readFileSync, readdirSync, rmSync, writeFileSync } from 'node:fs';
 import { resolve, join, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { createHash } from 'node:crypto';
@@ -50,8 +50,10 @@ writeFileSync(join(dist, 'index.html'), html);
 const policy = readFileSync(join(root, 'tv/privacy-content.html'), 'utf8');
 writeFileSync(join(dist, 'privacy.html'), `<!doctype html><html lang="en"><meta charset="utf-8"><title>Joker's Run privacy policy</title><style>body{max-width:900px;margin:48px auto;padding:24px;font:22px/1.6 sans-serif;background:#05080c;color:#f5f2ea}</style>${policy}</html>`);
 
+const sdkArtifacts = new Set(['.buildResult', '.build', '.sign', '.settings', '.externalToolBuilders', '.package', '.project', '.tproject', '.sdk_delta.info', '.rds_delta', '.tizen-ui-builder-tool.xml', '.DS_Store', 'webUnitTest']);
 function files(dir, prefix = '') {
   return readdirSync(dir, { withFileTypes: true }).flatMap(item => {
+    if (sdkArtifacts.has(item.name) || item.name.endsWith('.wgt') || /^(?:author-signature|signature\d+)\.xml$/.test(item.name)) return [];
     const relative = prefix + item.name;
     return item.isDirectory() ? files(join(dir, item.name), relative + '/') : [relative];
   }).sort();
@@ -68,7 +70,17 @@ if (process.argv.includes('--sign')) {
   const profile = process.env.SAMSUNG_CERT_PROFILE;
   if (!profile) throw new Error('SAMSUNG_CERT_PROFILE must name an existing Samsung author/distributor signing profile. No self-signed fallback is permitted.');
   const cli = process.env.TIZEN_CLI ?? 'tizen';
-  run(cli, ['package', '-t', 'wgt', '-s', profile, '-o', out, '--', dist]);
+  // SDK validation writes .buildResult alongside the source. Sign only the
+  // manifest's actual game files, regardless of previous SDK build/sign runs.
+  const staging = join(out, 'package-input');
+  rmSync(staging, { recursive: true, force: true });
+  mkdirSync(staging, { recursive: true });
+  for (const name of inputs) {
+    const destination = join(staging, name);
+    mkdirSync(dirname(destination), { recursive: true });
+    copyFileSync(join(dist, name), destination);
+  }
+  run(cli, ['package', '-t', 'wgt', '-s', profile, '-o', out, '--', staging]);
   const packages = readdirSync(out).filter(name => name.endsWith('.wgt') && !name.includes('unsigned'));
   if (packages.length !== 1) throw new Error('Expected exactly one signed WGT. Inspect the output directory.');
   const artifact = join(out, packages[0]);

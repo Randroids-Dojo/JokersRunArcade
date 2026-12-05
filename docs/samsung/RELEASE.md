@@ -29,8 +29,11 @@ No IDE launch or emulator verification is claimed.
 Samsung issued the author certificate for `RandroidSamsungTV` using the intended
 work account. Its encrypted certificate and password records are backed up locally
 outside this repository. Keep this author identity for updates. It expires on
-November 7, 2027. The distributor certificate and complete signing profile still
-require the target TV's DUID; `sdb devices` currently reports no connected TV.
+November 7, 2027. On December 5, 2026, Samsung accepted the exact owner-supplied
+Unique Device ID and issued a Public distributor certificate, expiring December 5,
+2027. The identifier is stored privately outside Git and is present in the issued
+certificate. `RandroidSamsungTV` is now active. A physical-device match remains
+unverified; `sdb devices` still reported no connected TV on December 5, 2026.
 
 Run `npm ci`, then `npm run build:samsung`. The production files are in
 `dist-samsung/`. The build writes a content hash manifest and
@@ -52,6 +55,17 @@ The signing command requires a profile and writes the signed artifact/hash recei
 in `release-artifacts/samsung/`. A successful local signature is distinct from
 Seller Office accepting the certificate and package. Do not modify a signed WGT.
 Keys, password files and profiles must stay outside Git and release attachments.
+Packaging excludes SDK build metadata and old signatures. The signing command
+copies only content-manifest files into a clean staging directory before invoking
+the SDK, so a prior `build-web` run cannot add its `.buildResult` copy to the WGT.
+
+The current signed artifact is `release-artifacts/samsung/Joker's Run.wgt`, SHA-256
+`a91d7a766813686ed2bdb1af0ff239193b093b7b94ba5bc9f9797842a809d6b9`.
+Independent XML-signature verification passes for both signatures and all 111
+references. The embedded issuer certificates match Samsung's official author and
+Public distributor CAs. All 54 game files match the content manifest, with no SDK
+metadata in the package. This does not establish successful TV installation or
+Seller Office acceptance.
 
 ## Controls and lifecycle
 
@@ -107,6 +121,9 @@ Record the exact model, firmware, Tizen version, package hash and results.
 1. Reuse the verified Randroid LLC business group and work Samsung account at
    <https://seller.samsungapps.com/tv/>. The Public Group is limited to U.S.
    distribution; further territories require Samsung Partner Group approval.
+   On December 5, Samsung temporarily blocked text and voice verification for a few
+   hours. Seller Office offers an existing nine-digit backup code as an alternative;
+   no backup code was provided. SDK authentication succeeded separately.
 2. Reuse Joker's Run (`3202611050850`), Tizen Web application, English default
    language. Its English title/description, Game category, Samsung 12+ self-rating
    and no-personal-information declaration were saved and reloaded. U.S. service
@@ -133,10 +150,13 @@ Record the exact model, firmware, Tizen version, package hash and results.
    purchases or voucher. Mission 01 is the only playable mission. Target the
    verified Google Play U.S. price of **USD 2.99**. Samsung supports Paid App
    distribution through its [Checkout DPI portal](https://dpi.samsungcheckout.com/),
-   whose sign-in currently requires the user to add phone-based two-step
-   verification. Do not publish this paid game as free to bypass that gate.
-   The image-use/copyright agreement also awaits action-time user approval
-   before saving the staged icon, background and screenshot uploads.
+   Phone verification was completed by the owner and confirmed by loading
+   Checkout's company-information form on December 5, 2026. Company and payout
+   registration remain incomplete. Verify current legal details before entering
+   them; no bank details have been entered. Do not publish the paid game as free.
+   The owner explicitly approved the required image-use/copyright agreement.
+   Accept it when saving the icon, background and screenshot uploads, then reload
+   to verify persistence. Prior-session staging alone does not establish a save.
 8. Request New Release / submit certification, then reload and record the actual
    resulting status and timestamp in `STATUS.json`. Upload, submission, approval
    and public availability are separate milestones.

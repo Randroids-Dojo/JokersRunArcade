@@ -255,12 +255,51 @@
     "touchChecksTotal": 28
   },
   "package": {
-    "path": "/Users/randroid/Documents/Dev/JokersRunArcade/release-artifacts/samsung/JokersRun-1.0.0.unsigned.wgt",
-    "signed": false,
-    "installable": false,
-    "uploadReady": false,
-    "sha256": "dc4cd453d67660a99203a66e3058642ccf319b72e883501cc0b3a1a47a3883c4",
-    "blocker": "Samsung author certificate is issued; distributor certificate, TV DUID and complete signing profile are still required."
+    "path": "/Users/randroid/Documents/Dev/JokersRunArcade/release-artifacts/samsung/Joker's Run.wgt",
+    "signed": true,
+    "installable": null,
+    "readyForDeviceInstall": true,
+    "deviceInstallationVerified": false,
+    "uploadReady": null,
+    "storeAcceptanceVerified": false,
+    "sha256": "a91d7a766813686ed2bdb1af0ff239193b093b7b94ba5bc9f9797842a809d6b9",
+    "bytes": 1182731,
+    "blocker": "No Tizen TV is connected for installation and physical QA; Samsung Seller Office sign-in is temporarily blocked, so package upload/validation is unverified.",
+    "payloadVerification": {
+      "files": 54,
+      "zipPathsMatchManifestPlusSignatures": true,
+      "allPayloadSha256MatchManifest": true,
+      "sdkArtifactsExcluded": true,
+      "verifiedAt": "2026-12-05T07:45:40.945778+00:00"
+    },
+    "signatureVerification": {
+      "tool": "SignXML 5.4.0; independent cryptography certificate checks",
+      "allReferenceDigestsValid": true,
+      "referenceCount": 111,
+      "signatures": [
+        {
+          "file": "author-signature.xml",
+          "signatureValid": true,
+          "allReferenceDigestsValid": true,
+          "references": 55,
+          "issuerCommonName": "Samsung VD Author CA",
+          "leafSha256": "0773b7e81f947ee9145871030210cbbde08d0eaaf409ed8b814fac3baadd11eb",
+          "issuerMatchesOfficialSamsungCA": true,
+          "expiresAt": "2027-11-07T23:28:25+00:00"
+        },
+        {
+          "file": "signature1.xml",
+          "signatureValid": true,
+          "allReferenceDigestsValid": true,
+          "references": 56,
+          "issuerCommonName": "VD DEVELOPER Public CA Class",
+          "leafSha256": "3056b0b08ef3d57fa3c9ff2cfe7e18ea9bf027c3e3048f57953f3c9661281c92",
+          "issuerMatchesOfficialSamsungCA": true,
+          "expiresAt": "2027-12-05T07:40:10+00:00",
+          "suppliedDuidPresentInSAN": true
+        }
+      ]
+    }
   },
   "contentFileCount": 54,
   "sdkBuild": {
