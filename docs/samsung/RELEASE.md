@@ -33,7 +33,10 @@ November 7, 2027. On December 5, 2026, Samsung accepted the exact owner-supplied
 Unique Device ID and issued a Public distributor certificate, expiring December 5,
 2027. The identifier is stored privately outside Git and is present in the issued
 certificate. `RandroidSamsungTV` is now active. A physical-device match remains
-unverified; `sdb devices` still reported no connected TV on December 5, 2026.
+unverified; `sdb devices` still reported no connected TV on December 6, 2026
+(America/Chicago). A reachability check found no open Tizen debugging port on the
+Mac's primary local network. The owner has been given the current Mac IP and the
+official Developer Mode setup steps.
 
 Run `npm ci`, then `npm run build:samsung`. The production files are in
 `dist-samsung/`. The build writes a content hash manifest and
@@ -137,8 +140,11 @@ Record the exact model, firmware, Tizen version, package hash and results.
    December 5.
 3. The signed `Jokers_Run.wgt` passed upload pre-test and is saved as version 1.0.0,
    **Ready To Submit**. Samsung detected `JkRunTv001.JokersRun`, package
-   `JkRunTv001`, API 8.0 and architecture ALL. Select supported Tizen 8+ model
-   groups, including eligible 2026 groups, after physical compatibility checks.
+   `JkRunTv001`, API 8.0 and architecture ALL. On December 6, the release form
+   was staged for 26 Samsung model groups from 2024–2026, including the S90H's
+   `26TV_PREMIUM1` group. The portal counts 53 selected platform variants.
+   Licensed third-party model groups were excluded. These are staged targets,
+   not verified physical-device compatibility or a submitted release.
 4. Fill the listing from `release/samsung/LISTING.json`, upload the two-part 1080p
    icon, legacy icon and four JPEG screenshots. Confirm public privacy URL text
    matches the TV policy if using an external link; the local public policy update
@@ -170,9 +176,14 @@ Record the exact model, firmware, Tizen version, package hash and results.
    The United States default market is set for app `3202611050850`.
    Do not publish the paid game as free.
    The owner-approved image-use/copyright agreement was accepted and reload
-   verified with the saved images. Billing Info remains unset: Samsung blocks the
-   release form until it is completed. The [Billing Info guide](https://developer.samsung.com/tv-seller-office/guides/applications/entering-application-information.html#Entering-Billing-Information)
-   describes in-app billing; the [DPI guide](https://developer.samsung.com/smarttv/develop/guides/samsung-checkout/samsung-checkout-dpi-portal.html)
+   verified with the saved images. On December 6, Billing Info was saved as
+   **Free** and verified after reload: both the live form and the
+   [Billing Info guide](https://developer.samsung.com/tv-seller-office/guides/applications/entering-application-information.html#Entering-Billing-Information)
+   define this as an application without a built-in billing function. This is
+   accurate for this package, which has no in-app purchases or Billing API.
+   It does **not** establish that the intended USD 2.99 upfront purchase price
+   has been configured. Saving it cleared the release-form completeness blocker.
+   The [DPI guide](https://developer.samsung.com/smarttv/develop/guides/samsung-checkout/samsung-checkout-dpi-portal.html)
    lists Paid App registration. However, the live Add Product menu offers only
    Consumable, Non Consumable, Limited Period, Subscription and Dynamic Product.
    The linked [full DPI guide](https://developer.samsung.com/smarttv/file/fac46dba-4cb5-4efa-b90d-430e740b03fe),
@@ -185,13 +196,23 @@ Record the exact model, firmware, Tizen version, package hash and results.
    **Message sent**; sender, recipient, subject and the approved body were read
    back in Sent Mail. The Seller Office description editor did not render, so the
    message used the support address listed on DPI's Support > FAQ page. No Seller
-   Office Q&A ticket was created. Samsung's response remains pending.
-   The offline package has no in-app billing API. Resolve pricing and the correct
-   Billing Info declaration before saving it or requesting certification. Do not
-   assert an unimplemented purchase integration or its tests.
-8. Request New Release / submit certification, then reload and record the actual
-   resulting status and timestamp in `STATUS.json`. Upload, submission, approval
-   and public availability are separate milestones.
+   Office Q&A ticket was created. A search of all work mail on December 6 found
+   no reply. The live DPI Add Product menu was rechecked that day and still
+   omitted Paid App. No alternative product or business model was created.
+   Resolve the upfront price before requesting certification. Do not assert an
+   unimplemented purchase integration or its tests.
+8. The Request New Release form is staged with version 1.0.0, the selected
+   2024–2026 model groups, English release notes, reviewer instructions, optional
+   update, and no release with minor defects. Both non-binding notices were
+   acknowledged; the release pre-test reports **Pass** and final **Done** is
+   enabled. **Done was not pressed.** The current reviewer note accurately says
+   physical S90H verification is pending. The form has no upfront-price field.
+   `release/samsung/RELEASE_DRAFT.json` preserves the exact staged values;
+   persistence after reload has not been verified. Resolve pricing, complete
+   physical QA, update the reviewer note and revalidate the form before final
+   submission. Then reload and record the actual resulting status and timestamp
+   in `STATUS.json`. Upload, submission, approval and public availability are
+   separate milestones.
 
 To regenerate the UI Description after updating captures, download and extract the
 current template, run the TV runtime and complete-mission QA commands, then run:

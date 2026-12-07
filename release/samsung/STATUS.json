@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-05T20:04:47.132629+00:00",
-  "state": "package_ready_to_submit_waiting_for_paid_billing_and_tv_verification",
+  "updatedAt": "2026-12-07T01:24:25.288909+00:00",
+  "state": "release_form_prepared_waiting_for_upfront_price_and_tv_verification",
   "application": "Joker's Run",
   "version": "1.0.0",
   "platform": "Samsung Smart TV / Tizen Web",
@@ -27,7 +27,7 @@
     "browserRuntimePassed": true,
     "fullAutomatedMissionPassed": true,
     "physicalSamsungTVPassed": false,
-    "physicalSamsungTVObservation": "On 2026-12-05, sdb devices reported no connected device, and the official SDK helper found zero devices with the Tizen debugging port open on the Mac's primary local subnet."
+    "physicalSamsungTVObservation": "On December 6, 2026 (America/Chicago), sdb devices reported no connected TV before and after store work. A TCP reachability check found no host accepting the Tizen debugging port 26101 on the Mac primary local network. Developer Mode setup with the current Mac IP was requested from the owner."
   },
   "submission": {
     "sellerOfficeUrl": "https://seller.samsungapps.com/tv/",
@@ -52,14 +52,14 @@
     "featureReloadVerified": true,
     "billingPriceTarget": "USD 2.99, matching live Google Play U.S. price.",
     "billingConfigured": false,
-    "billingBlocker": "Company and payout registration are saved and read back. The current DPI Add Product menu has no Paid App option and Seller Office has no upfront-price field. The USD 2.99 upfront-price route remains unconfirmed; Billing Info is unset.",
+    "billingBlocker": "The intended USD 2.99 upfront price remains unconfigured. Paid App is absent from the live DPI Add Product menu. The accurate no-in-app-billing declaration is saved; the declaration does not establish an upfront price.",
     "imagesStaged": true,
     "imagesSaveVerified": true,
     "imagesBlocker": null,
     "uiDescriptionAttachedVerified": true,
     "uiDescriptionUploadNote": "JokersRun-UI-Description-1.0.0.pptx uploaded, saved with success acknowledgement, and read back after reload and navigating away/back.",
-    "browserAutomation": "Company and payout saved, then read back in Change Information (All Apps). United States default market saved. Live Google Play merchant payout account matched. No billing declaration or certification submission was made.",
-    "authenticationObservation": "Work account and Randroid LLC group verified again on December 5. Existing saved credentials and existing backup codes restored expired portal sessions; no password, two-step setting or vault item was changed.",
+    "browserAutomation": "No-in-app-billing declaration (Free) saved and reload verified. Release form staged for 26 Samsung model groups across 2024-2026, optional update, no release with minor defects, notices acknowledged, pre-test Pass and final Done enabled. Done was not pressed. Live Checkout product types still omit Paid App.",
+    "authenticationObservation": "Work Samsung account and Randroid LLC group verified again on December 6. Existing saved credentials, a one-time work-email code and existing backup codes restored expired portal sessions; no password, two-step setting or vault item was changed.",
     "checkoutPhoneVerificationCompleted": true,
     "checkoutPhoneVerificationVerifiedAt": "2026-12-05",
     "imagesStagingObservation": "Logo, icon background, legacy icon, detail background and four JPEG screenshots uploaded. Save confirmation completed; all image slots and accepted agreement verified after reload.",
@@ -82,7 +82,7 @@
     "reviewerNotesSavedAndReloadVerified": true,
     "geoIpBlock": "Unuse; persisted",
     "releaseFormChecked": true,
-    "releaseFormBlocker": "All information must be entered to submit. You can submit after you input the 'Billing Info'.",
+    "releaseFormBlocker": null,
     "storeUploadsVerifiedAt": "2026-12-05T08:17:31.315189+00:00",
     "checkoutCompanySavedAndReadbackVerified": true,
     "checkoutPayoutSavedAndReadbackVerified": true,
@@ -116,14 +116,53 @@
       "recipientSource": "https://dpi.samsungcheckout.com/support/faq",
       "sellerOfficeQnaTicketCreated": false,
       "portalFallbackReason": "Seller Office Q&A description editor did not render; after hard reload the page body remained blank.",
-      "replyStatus": "Awaiting response"
-    }
+      "replyStatus": "No reply found in the work mailbox on December 6, 2026 (America/Chicago)",
+      "replySearchScope": "All mail, sender or app ID"
+    },
+    "billingInfoDeclarationSavedAndReloadVerified": true,
+    "billingFunctionDeclaration": "Free",
+    "billingFunctionDeclarationMeaning": "No built-in billing function; no in-app purchases. This is not evidence that an upfront USD 2.99 price has been set.",
+    "billingInfoGuide": "https://developer.samsung.com/tv-seller-office/guides/applications/entering-application-information.html#Entering-Billing-Information",
+    "billingInfoVerifiedAt": "2026-12-07T01:24:25.288909+00:00",
+    "releaseFormPreTest": "Pass",
+    "releaseFormReadyForFinalAction": true,
+    "releaseFormFinalActionPerformed": false,
+    "releaseDraftPath": "release/samsung/RELEASE_DRAFT.json",
+    "supportedModelGroupsStaged": [
+      "26TV_STANDARD1",
+      "26TV_PREMIUM5",
+      "26TV_PREMIUM2",
+      "26TV_PREMIUM1",
+      "26TV_BASIC5",
+      "26TV_BASIC2",
+      "26TV_BASIC1",
+      "25TV_STANDARD1",
+      "25TV_PREMIUM4",
+      "25TV_PREMIUM3",
+      "25TV_PREMIUM2",
+      "25TV_PREMIUM1",
+      "25TV_BASIC3",
+      "25TV_BASIC2",
+      "25TV_BASIC1",
+      "24TV_STANDARD3",
+      "24TV_STANDARD2",
+      "24TV_STANDARD1",
+      "24TV_PREMIUM6",
+      "24TV_PREMIUM5",
+      "24TV_PREMIUM4",
+      "24TV_PREMIUM2",
+      "24TV_PREMIUM1",
+      "24TV_BASIC4",
+      "24TV_BASIC3",
+      "24TV_BASIC2"
+    ],
+    "supportedModelGroupSelectionPersistenceVerified": false,
+    "checkoutPricingMenuRecheckedAt": "2026-12-07T01:24:25.288909+00:00"
   },
   "blockers": [
-    "The USD 2.99 upfront-price configuration is unresolved: Paid App is absent from this app's live DPI product menu. Company and payout registration are complete.",
-    "Seller Office blocks the release form until Billing Info is entered. No final release request was submitted.",
+    "The intended USD 2.99 upfront price remains unconfigured: Paid App is absent from the live app DPI product menu. Samsung support has not replied.",
     "No Tizen TV is connected. Signed-package installation, supplied identifier matching and complete physical-TV playtesting remain unverified.",
-    "Supported model groups still need selection and certification still needs submission after the remaining setup and verification."
+    "The release form is staged and passes pre-test, but certification has not been submitted. Revalidate the form after resolving pricing and physical QA."
   ],
   "prepared": [
     "Signed WGT with 54 manifest-matched payload files and two cryptographically verified Samsung signatures; original author identity retained",
@@ -133,14 +172,15 @@
     "Store logo/background, legacy icon, detail background and four screenshots saved and reload verified; approved image-use agreement accepted",
     "Completed 14-slide UI Description PPTX uploaded, saved and read back with no-login/no-voucher reviewer notes",
     "Previously saved English listing, Game category, 12+ self-rating, no personal information collection and U.S. territory; optional gamepad declaration read back",
-    "Checkout phone, verified company registration, matching Google Play merchant payout account and United States default app market; company/payout read back after saving"
+    "Checkout phone, verified company registration, matching Google Play merchant payout account and United States default app market; company/payout read back after saving",
+    "Accurate no-in-app-billing declaration saved as Free and reload verified against Samsung guidance",
+    "Release form staged for 26 Samsung model groups (53 platform entries), including S90H group 26TV_PREMIUM1; release notes and reviewer instructions filled; pre-test Pass and final Done enabled without submitting"
   ],
   "pending": [
-    "Await Samsung pricing clarification, then resolve and configure the intended USD 2.99 upfront price and correct Billing Info declaration",
-    "Complete the Seller Office Billing Info declaration consistently with the actual paid-app configuration and no in-app purchases",
+    "Resolve and configure the intended USD 2.99 upfront price after Samsung clarification",
     "Connect the TV in Developer Mode and install the signed WGT to verify the supplied identifier matches that TV",
     "Complete a physical-TV mission and remote/gamepad/platform lifecycle playtest, recording model, firmware, package hash and results",
-    "Select supported Tizen 8+ model groups for the validated version",
+    "Revalidate the staged 2024-2026 model groups and release form; update the tester note after physical QA",
     "Request certification and reload/record the actual resulting review state"
   ],
   "sdk": {
