@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T01:24:25.288909+00:00",
+  "updatedAt": "2026-12-07T01:28:53.465521+00:00",
   "state": "release_form_prepared_waiting_for_upfront_price_and_tv_verification",
   "application": "Joker's Run",
   "version": "1.0.0",
@@ -27,7 +27,18 @@
     "browserRuntimePassed": true,
     "fullAutomatedMissionPassed": true,
     "physicalSamsungTVPassed": false,
-    "physicalSamsungTVObservation": "On December 6, 2026 (America/Chicago), sdb devices reported no connected TV before and after store work. A TCP reachability check found no host accepting the Tizen debugging port 26101 on the Mac primary local network. Developer Mode setup with the current Mac IP was requested from the owner."
+    "physicalSamsungTVObservation": "On December 6, 2026 (America/Chicago), SSDP/UPnP discovery identified the owner S90H, model QN77S90HAEXZA, on the local network. The Tizen debugging port was unreachable, sdb devices remained empty and direct sdb connect failed. Developer Mode setup with the current Mac IP is pending owner action; no installation or gameplay is verified.",
+    "physicalSamsungTVDiscovery": {
+      "observedAt": "2026-12-07T01:28:53.465521+00:00",
+      "model": "QN77S90HAEXZA",
+      "discoveryProtocol": "SSDP / UPnP device description",
+      "discoveredOnLocalNetwork": true,
+      "sdbConnected": false,
+      "directSdkConnectionError": "error: failed to connect to remote target (discovered TV)",
+      "signedPackageInstalled": false,
+      "certificateIdentifierMatchedToPhysicalTv": false,
+      "physicalGameplayVerified": false
+    }
   },
   "submission": {
     "sellerOfficeUrl": "https://seller.samsungapps.com/tv/",
@@ -178,7 +189,7 @@
   ],
   "pending": [
     "Resolve and configure the intended USD 2.99 upfront price after Samsung clarification",
-    "Connect the TV in Developer Mode and install the signed WGT to verify the supplied identifier matches that TV",
+    "Enable Developer Mode on the discovered S90H with the current Mac host IP, then connect and install the signed WGT to verify its device identifier",
     "Complete a physical-TV mission and remote/gamepad/platform lifecycle playtest, recording model, firmware, package hash and results",
     "Revalidate the staged 2024-2026 model groups and release form; update the tester note after physical QA",
     "Request certification and reload/record the actual resulting review state"

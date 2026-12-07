@@ -423,5 +423,16 @@
     "billingFunctionDeclaration": "Free",
     "billingInfoGuide": "https://developer.samsung.com/tv-seller-office/guides/applications/entering-application-information.html#Entering-Billing-Information",
     "pricingMenuRecheckedAt": "2026-12-07T01:24:25.288909+00:00"
+  },
+  "physicalDeviceConnection": {
+    "observedAt": "2026-12-07T01:28:53.465521+00:00",
+    "model": "QN77S90HAEXZA",
+    "discoveryProtocol": "SSDP / UPnP device description",
+    "discoveredOnLocalNetwork": true,
+    "sdbConnected": false,
+    "directSdkConnectionError": "error: failed to connect to remote target (discovered TV)",
+    "signedPackageInstalled": false,
+    "certificateIdentifierMatchedToPhysicalTv": false,
+    "physicalGameplayVerified": false
   }
 }

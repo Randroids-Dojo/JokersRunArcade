@@ -36,7 +36,10 @@ certificate. `RandroidSamsungTV` is now active. A physical-device match remains
 unverified; `sdb devices` still reported no connected TV on December 6, 2026
 (America/Chicago). A reachability check found no open Tizen debugging port on the
 Mac's primary local network. The owner has been given the current Mac IP and the
-official Developer Mode setup steps.
+official Developer Mode setup steps. SSDP/UPnP discovery subsequently identified
+the owner's S90H as model `QN77S90HAEXZA`, but direct `sdb connect` failed and the
+SDK device list remained empty. Network discovery confirms the TV's presence,
+not developer access, certificate-identifier matching or successful installation.
 
 Run `npm ci`, then `npm run build:samsung`. The production files are in
 `dist-samsung/`. The build writes a content hash manifest and
